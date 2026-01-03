@@ -1,72 +1,148 @@
-## Hosted Link-[click here](https://ai-image-generation-app-one.vercel.app/)
+# 🚖 QuickRide Taxi - Taxi Booking Website
 
-# Getting Started with Create React App
+A fully responsive taxi booking website built with React. Users can book rides and contact the service directly via WhatsApp.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Features
 
-## Available Scripts
+✨ **Key Features:**
+- 📱 Fully responsive design (mobile, tablet, desktop)
+- 🚖 Easy ride booking form
+- 💬 WhatsApp integration for instant booking and contact
+- 🎨 Modern, professional UI with smooth animations
+- 🚗 Multiple vehicle types (Economy, Premium, SUV)
+- 🕐 24/7 service information
+- 📍 Pickup and drop-off location selection
+- 📅 Date and time scheduling
+- 👥 Passenger count selection
 
-In the project directory, you can run:
+## Sections
 
-### `npm start`
+1. **Navigation Bar** - Sticky navigation with quick links
+2. **Hero Section** - Eye-catching banner with call-to-action buttons
+3. **Features Section** - Highlights key benefits (24/7 service, professional drivers, affordable rates, safe rides)
+4. **Services Section** - Display different taxi types with pricing tiers
+5. **Booking Form** - Complete booking form with WhatsApp integration
+6. **Contact Section** - Multiple contact methods including WhatsApp
+7. **Footer** - Company information and quick links
+8. **Floating WhatsApp Button** - Always accessible contact button
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## WhatsApp Integration
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The website includes two ways to contact via WhatsApp:
 
-### `npm test`
+1. **Booking Form Submission**: When users fill out the booking form and submit, it opens WhatsApp with a pre-filled message containing all booking details.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. **Direct Contact Buttons**: Multiple "Contact on WhatsApp" buttons throughout the site for general inquiries.
 
-### `npm run build`
+### How to Configure WhatsApp Number
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+In `src/App.js`, update the phone number in two places:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```javascript
+const phoneNumber = '1234567890'; // Replace with your WhatsApp business number
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+**Format**: Use international format without '+' or spaces (e.g., '1234567890' for US, '447123456789' for UK)
 
-### `npm run eject`
+## Installation & Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Install Dependencies**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Start Development Server**
+```bash
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The app will open at [http://localhost:3000](http://localhost:3000)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. **Build for Production**
+```bash
+npm run build
+```
 
-## Learn More
+## Customization
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Update Company Information
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Edit `src/App.js` to update:
+- Company name (currently "QuickRide Taxi")
+- Phone numbers
+- Email addresses
+- WhatsApp number
+- Service descriptions
 
-### Code Splitting
+### Modify Colors
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Edit `src/App.css` to change the color scheme:
 
-### Analyzing the Bundle Size
+```css
+:root {
+  --primary-color: #ffc107;      /* Yellow - main brand color */
+  --secondary-color: #212529;    /* Dark gray/black */
+  --accent-color: #ff9800;       /* Orange accent */
+}
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Add More Vehicle Types
 
-### Making a Progressive Web App
+In `src/App.js`, add more service cards in the Services Section:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```javascript
+<div className="service-card">
+  <div className="service-image">🚗</div>
+  <h3>Your Vehicle Type</h3>
+  <p>Description</p>
+  <ul className="service-features">
+    <li>Feature 1</li>
+    <li>Feature 2</li>
+    <li>Feature 3</li>
+  </ul>
+  <button onClick={handleWhatsAppContact} className="btn btn-outline">Book Now</button>
+</div>
+```
 
-### Advanced Configuration
+## Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The website is fully responsive with breakpoints for:
+- **Desktop**: 1200px and above
+- **Tablet**: 768px - 1199px
+- **Mobile**: Below 768px
+- **Small Mobile**: Below 480px
 
-### Deployment
+## Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- **React** - Frontend framework
+- **CSS3** - Styling with CSS Grid and Flexbox
+- **WhatsApp API** - Direct messaging integration
+- **React Hooks** - State management (useState)
 
-### `npm run build` fails to minify
+## Browser Support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
+
+## Deployment
+
+This app can be deployed to:
+- **Vercel**: `vercel deploy`
+- **Netlify**: Drag and drop the `build` folder
+- **GitHub Pages**: Follow Create React App deployment guide
+- **Any static hosting service**
+
+## License
+
+This project is open source and available for personal and commercial use.
+
+## Support
+
+For issues or questions, please contact via WhatsApp or email as shown on the website.
+
+---
+
+**Built with ❤️ using React**
